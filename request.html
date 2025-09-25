@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ฟอร์มขอรับของ</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>ฟอร์มขอรับของ</h1>
+        <nav>
+            <a href="index.html">📦 แจกของ</a>
+            <a href="post.html">➕ โพสต์สิ่งของสำหรับแจก</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="request-form-section">
+            <div class="card">
+                <h2>รายการของที่เลือก</h2>
+                <div id="selected-items" class="selected-items-container">
+                    </div>
+            </div>
+
+            <div class="card">
+                <h2>แผนที่จุดแจกของ</h2>
+                <div id="map" style="height:400px;"></div>
+            </div>
+
+            <div class="card">
+                <h2>ฟอร์มขอรับของ</h2>
+                <form id="request-form">
+                    <input type="text" id="name" placeholder="ชื่อ-นามสกุล" required><br><br>
+                    <input type="email" id="email" placeholder="อีเมล" required><br><br>
+                    <input type="text" id="phone" placeholder="เบอร์โทร" required><br><br>
+                    <textarea id="note" placeholder="หมายเหตุ"></textarea><br><br>
+                    <button type="submit">ส่งคำขอ</button>
+                </form>
+                <div id="form-msg" style="color:red; margin-top:10px;"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        © โครงการแจกของ
+    </footer>
+</body>
+</html>

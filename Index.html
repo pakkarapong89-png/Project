@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>โครงการแจกของ</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>โครงการแจกของ</h1>
+    <nav>
+      <a href="index.html">📦 แจกของ</a>
+      <a href="post.html">➕ โพสต์สิ่งของสำหรับแจก</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="donation" class="active">
+      <div class="card categories-container">
+        <h2>หมวดหมู่สิ่งของ</h2>
+        <div id="category-menu" class="category-menu">
+          </div>
+      </div>
+      <div class="card">
+        <h2>รายการของที่แจก</h2>
+        <div id="items-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © โครงการแจกของ
+  </footer>
+</body>
+</html>

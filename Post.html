@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-s cale=1.0">
+  <title>โพสต์สิ่งของแจก</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>โพสต์สิ่งของแจก</h1>
+    <nav>
+      <a href="index.html">📦 แจกของ</a>
+      <a href="post.html">➕ โพสต์สิ่งของสำหรับแจก</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="post-item">
+      <div class="card">
+        <h2>โพสต์สิ่งของใหม่</h2>
+        <form id="post-form">
+          <input type="text" id="post-name" placeholder="ชื่อสิ่งของ" required><br><br>
+          <textarea id="post-description" placeholder="รายละเอียดของสิ่งของ"></textarea><br><br>
+          <input type="text" id="contact-name" placeholder="ชื่อผู้ติดต่อ" required><br><br>
+          <input type="tel" id="contact-phone" placeholder="เบอร์โทรศัพท์" required><br><br>
+          <label for="category">หมวดหมู่:</label><br>
+          <select id="category" required>
+            <option value="">เลือกหมวดหมู่</option>
+            <option value="เสื้อผ้า & เครื่องแต่งกาย">เสื้อผ้า & เครื่องแต่งกาย</option>
+            <option value="ของกิน & อุปโภคบริโภค">ของกิน & อุปโภคบริโภค</option>
+            <option value="เฟอร์นิเจอร์ & ของใช้ในบ้าน">เฟอร์นิเจอร์ & ของใช้ในบ้าน</option>
+            <option value="เครื่องใช้ไฟฟ้า & อิเล็กทรอนิกส์">เครื่องใช้ไฟฟ้า & อิเล็กทรอนิกส์</option>
+            <option value="หนังสือ & การศึกษา">หนังสือ & การศึกษา</option>
+            <option value="ของเล่น & สันทนาการ">ของเล่น & สันทนาการ</option>
+            <option value="สุขภาพ & ความงาม">สุขภาพ & ความงาม</option>
+            <option value="สัตว์เลี้ยง">สัตว์เลี้ยง</option>
+            <option value="อื่น ๆ / เบ็ดเตล็ด">อื่น ๆ / เบ็ดเตล็ด</option>
+          </select><br><br>
+          <label>📍 ตำแหน่งที่ตั้ง:</label><br>
+          <div id="post-map" style="height:400px;"></div><br>
+          <button type="submit">โพสต์สิ่งของ</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © โครงการแจกของ
+  </footer>
+</body>
+</html>
